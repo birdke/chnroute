@@ -3026,7 +3026,6 @@ add list=dpbr-CT address=1.119.192.0/20
 add list=dpbr-CT address=2.58.86.0/24
 add list=dpbr-CT address=2.59.182.0/24
 add list=dpbr-CT address=8.25.82.0/24
-add list=dpbr-CT address=8.38.121.0/24
 add list=dpbr-CT address=8.45.52.0/24
 add list=dpbr-CT address=8.45.176.0/24
 add list=dpbr-CT address=8.48.85.0/24
@@ -3189,7 +3188,7 @@ add list=dpbr-CT address=43.109.178.0/23
 add list=dpbr-CT address=43.109.184.0/23
 add list=dpbr-CT address=43.109.186.0/24
 add list=dpbr-CT address=43.109.188.0/24
-add list=dpbr-CT address=43.109.190.0/24
+add list=dpbr-CT address=43.109.190.0/23
 add list=dpbr-CT address=43.109.192.0/21
 add list=dpbr-CT address=43.109.200.0/23
 add list=dpbr-CT address=43.109.202.0/24
@@ -3283,6 +3282,7 @@ add list=dpbr-CT address=43.255.68.0/22
 add list=dpbr-CT address=43.255.184.0/22
 add list=dpbr-CT address=43.255.224.0/22
 add list=dpbr-CT address=44.30.120.0/24
+add list=dpbr-CT address=44.30.131.0/24
 add list=dpbr-CT address=44.30.149.0/24
 add list=dpbr-CT address=44.30.152.0/24
 add list=dpbr-CT address=44.30.164.0/24
@@ -3358,7 +3358,6 @@ add list=dpbr-CT address=47.246.50.0/24
 add list=dpbr-CT address=47.246.57.0/24
 add list=dpbr-CT address=47.246.58.0/24
 add list=dpbr-CT address=47.246.60.0/22
-add list=dpbr-CT address=47.246.64.0/24
 add list=dpbr-CT address=49.4.0.0/19
 add list=dpbr-CT address=49.4.48.0/20
 add list=dpbr-CT address=49.4.64.0/19
@@ -3506,7 +3505,6 @@ add list=dpbr-CT address=77.216.50.0/23
 add list=dpbr-CT address=78.105.182.0/23
 add list=dpbr-CT address=79.175.67.0/24
 add list=dpbr-CT address=79.180.180.0/24
-add list=dpbr-CT address=79.182.118.0/24
 add list=dpbr-CT address=81.68.0.0/14
 add list=dpbr-CT address=82.22.30.0/23
 add list=dpbr-CT address=82.38.7.0/24
@@ -3658,7 +3656,6 @@ add list=dpbr-CT address=103.83.64.0/22
 add list=dpbr-CT address=103.84.137.0/24
 add list=dpbr-CT address=103.84.139.0/24
 add list=dpbr-CT address=103.85.20.0/22
-add list=dpbr-CT address=103.85.86.0/23
 add list=dpbr-CT address=103.85.147.0/24
 add list=dpbr-CT address=103.88.64.0/22
 add list=dpbr-CT address=103.88.96.0/22
@@ -4574,7 +4571,6 @@ add list=dpbr-CT address=163.244.246.0/24
 add list=dpbr-CT address=164.163.236.0/22
 add list=dpbr-CT address=165.101.208.0/23
 add list=dpbr-CT address=167.220.244.0/22
-add list=dpbr-CT address=169.40.59.0/24
 add list=dpbr-CT address=171.22.78.0/24
 add list=dpbr-CT address=172.81.192.0/18
 add list=dpbr-CT address=173.211.42.0/24
